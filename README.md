@@ -1,4 +1,13 @@
-## Hi there 👋
+## 💻 Um desenvolvedor que ama transformar ideias em código!
+
+![Desenvolvendo ideias em código](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGFocW1veWJ5NnJkN2dtbGZyczN5NmszcnZvZTRpZnd3N3MyNXFobyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TLnWsIBRegQyWxG4Dw/giphy.gif)
+
+# 👋 Olá, eu sou o Flávio Diniz!
+
+Sou graduado em **Análise e Desenvolvimento de Sistemas** e atualmente curso **Pós-Graduação em Desenvolvimento Full Stack**. Apaixonado por tecnologia, estou sempre em busca de novos desafios e aprendizados.
+
+📫 **Conecte-se comigo:** [LinkedIn](https://www.linkedin.com/in/flaviogdiniz)
+
 
 <!--
 **flaviogdiniz/flaviogdiniz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
